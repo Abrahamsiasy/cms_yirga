@@ -1,0 +1,67 @@
+# OS
+.DS_Store
+.DS_Store?
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE
+/nbproject/
+.idea/
+.vscode/
+*.code-workspace
+## Sublime Text cache files
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Environment and local secrets (commit .env.example only; configure real vars on server)
+.env
+.env.*
+!.env.example
+
+# CodeIgniter writable paths
+/application/cache/*
+!/application/cache/index.html
+
+/application/logs/*
+!/application/logs/index.html
+
+!application/*/.htaccess
+
+# Composer — run `composer install --no-dev` on the server (commit composer.lock for reproducible deploys)
+/vendor/
+
+# PHPUnit / coverage / cache
+/tests/tests/
+/tests/results/
+.phpunit.result.cache
+.phpunit.cache/
+phpunit.phar
+/coverage/
+clover.xml
+*.cache
+
+# CMS uploads — not versioned; copy from backup or previous host after deploy (dirs kept via .gitkeep)
+/public/uploads/*
+!/public/uploads/.gitkeep
+/public/uploads/portfolio_photos/*
+!/public/uploads/portfolio_photos/.gitkeep
+
+# CodeIgniter upstream doc build artifacts (if present)
+user_guide_src/build/*
+user_guide_src/cilexlexer/build/*
+user_guide_src/cilexlexer/dist/*
+user_guide_src/cilexlexer/pycilexlexer.egg-info/*
+
+# Local test database
+tests/mocks/database/ci_test.sqlite
+
+# Optional front-end tooling (if added later)
+/node_modules/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
