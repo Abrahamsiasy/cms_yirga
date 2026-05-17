@@ -298,6 +298,21 @@
 						</ul>
 					</li>
 
+					<li class="treeview <?php if( ($class_name == 'catalog_brand') || ($class_name == 'catalog_category') || ($class_name == 'catalog_product') ) {echo 'active';} ?>">
+						<a href="#">
+							<i class="fa fa-shopping-bag"></i>
+							<span>Product Management</span>
+							<span class="pull-right-container">
+								<i class="fa fa-angle-left pull-right"></i>
+							</span>
+						</a>
+						<ul class="treeview-menu">
+							<li><a href="<?php echo base_url(); ?>admin/catalog_category"><i class="fa fa-circle-o"></i> Categories</a></li>
+							<li><a href="<?php echo base_url(); ?>admin/catalog_brand"><i class="fa fa-circle-o"></i> Brands</a></li>
+							<li><a href="<?php echo base_url(); ?>admin/catalog_product"><i class="fa fa-circle-o"></i> Products</a></li>
+						</ul>
+					</li>
+
 			        <li class="treeview <?php if( ($class_name == 'client') ) {echo 'active';} ?>">
 			          <a href="<?php echo base_url(); ?>admin/client">
 			            <i class="fa fa-clone"></i> <span>Client</span>

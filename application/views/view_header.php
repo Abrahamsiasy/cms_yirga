@@ -191,6 +191,20 @@ $success_message = '';
             echo '<meta property="og:image" content="'.base_url().'public/uploads/'.$og_photo.'">';
         }
     }
+    if($class_name == 'catalog_categories' || $class_name == 'catalog_products' || $class_name == 'catalog_product')
+    {
+        if(isset($catalog_seo) && is_array($catalog_seo)) {
+            echo '<title>'.pk($catalog_seo,'title').'</title>';
+            echo '<meta name="description" content="'.pk($catalog_seo,'description').'">';
+            echo '<meta name="keywords" content="'.pk($catalog_seo,'keywords').'">';
+            echo '<link rel="canonical" href="'.pk($catalog_seo,'canonical').'">';
+            echo '<meta property="og:title" content="'.pk($catalog_seo,'og_title').'">';
+            echo '<meta property="og:description" content="'.pk($catalog_seo,'og_description').'">';
+            echo '<meta property="og:image" content="'.pk($catalog_seo,'og_image').'">';
+            echo '<meta property="og:url" content="'.pk($catalog_seo,'og_url').'">';
+            echo '<meta property="og:type" content="website">';
+        }
+    }
     ?>
 
     <!-- Favicon -->
@@ -571,15 +585,19 @@ $success_message = '';
                             <li><a href="<?php echo base_url(); ?>service"><?php echo SERVICE; ?></a></li>
                             <?php endif; ?>
 
-                            <?php if($arr_menu[10] == 'Show'): ?>
+                            <?php if(isset($arr_menu[10]) && $arr_menu[10] == 'Show'): ?>
                             <li><a href="<?php echo base_url(); ?>portfolio"><?php echo PORTFOLIO; ?></a></li>
                             <?php endif; ?>
 
-                            <?php if($arr_menu[11] == 'Show'): ?>
+                            <?php if(isset($arr_menu[13]) && $arr_menu[13] == 'Show'): ?>
+                            <li><a href="<?php echo base_url(); ?>products"><?php echo defined('PRODUCTS') ? PRODUCTS : 'Products'; ?></a></li>
+                            <?php endif; ?>
+
+                            <?php if(isset($arr_menu[11]) && $arr_menu[11] == 'Show'): ?>
                             <li><a href="<?php echo base_url(); ?>news"><?php echo NEWS; ?></a></li>
                             <?php endif; ?>
 
-                            <?php if($arr_menu[12] == 'Show'): ?>
+                            <?php if(isset($arr_menu[12]) && $arr_menu[12] == 'Show'): ?>
                             <li><a href="<?php echo base_url(); ?>contact"><?php echo CONTACT; ?></a></li>
                             <?php endif; ?>
 
